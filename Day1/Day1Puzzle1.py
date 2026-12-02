@@ -54,5 +54,5 @@ def multiply_ids(id_list : list[str]) -> int:
         total *= int(item)
     return total
 
-print(f"Puzzle 1: {multiply_ids(find_biggest_values(find_number_of_ids("Day1\day1Input.txt"), 3))}")
-print(f"Puzzle 2: {multiply_ids(find_smallest_values(find_number_of_ids("Day1\day1Input.txt"), 3))}")
+print(f"Puzzle 1: {multiply_ids(find_biggest_values(find_number_of_ids("Day1\\day1Input.txt"), 3))}")
+print(f"Puzzle 2: {multiply_ids(find_smallest_values(find_number_of_ids("Day1\\day1Input.txt"), 3))}")
